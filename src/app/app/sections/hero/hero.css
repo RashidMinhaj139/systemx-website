@@ -1,0 +1,51 @@
+.hero {
+  padding-top: 160px;
+  background: radial-gradient(circle at top, #ffffff, #f1f5f9);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 58px;
+  font-weight: 900;
+  letter-spacing: -2px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.hero p {
+  margin-top: 20px;
+  font-size: 18px;
+  color: #64748b;
+  max-width: 650px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.buttons {
+  margin-top: 30px;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.primary {
+  background: #ec4899;
+  color: white;
+  padding: 14px 26px;
+  border-radius: 14px;
+  border: none;
+  font-weight: 600;
+}
+
+.secondary {
+  border: 1px solid #ec4899;
+  color: #ec4899;
+  background: white;
+  padding: 14px 26px;
+  border-radius: 14px;
+}

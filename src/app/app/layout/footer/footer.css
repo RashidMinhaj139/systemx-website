@@ -1,0 +1,76 @@
+.footer {
+  background: #0f172a;
+  color: #cbd5e1;
+  padding: 80px 0 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* GRID LAYOUT */
+.grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.5fr;
+  gap: 40px;
+}
+
+/* BRAND */
+.brand h2 {
+  color: white;
+  font-size: 24px;
+  font-weight: 900;
+}
+
+.brand span {
+  color: #ec4899;
+}
+
+.brand p {
+  margin-top: 15px;
+  color: #94a3b8;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+/* LINKS */
+.links h3,
+.contact h3 {
+  color: white;
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+.links a {
+  display: block;
+  color: #94a3b8;
+  text-decoration: none;
+  margin-bottom: 8px;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.links a:hover {
+  color: #ec4899;
+  transform: translateX(4px);
+}
+
+/* CONTACT */
+.contact p {
+  font-size: 14px;
+  color: #94a3b8;
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+/* BOTTOM BAR */
+.bottom {
+  margin-top: 50px;
+  border-top: 1px solid #1e293b;
+  padding-top: 15px;
+  text-align: center;
+  font-size: 13px;
+  color: #64748b;
+}
